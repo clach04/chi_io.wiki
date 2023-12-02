@@ -8,3 +8,35 @@ Everything is little-endian.
     Padding bytes (potentially none)
 
 
+## Extracts [sic] From Tombo original source code:
+
+### Tombo GUI CryptManager.cpp
+
+https://github.com/clach04/tombo/blob/8d0e95cd1cb51a2a6cbed1fa09fedac4c3c3f2c6/Src/CryptManager.cpp#L124
+
+	//////////////////////////////////////////////////
+	// Encrypt data and add header
+	//////////////////////////////////////////////////
+	// CryptManagerによる暗号化ファイルのフォーマット
+	// The format of the container is:
+	// 0-3  : BF01(4 bytes)
+	// 4-7  : data length (include randum area + md5sum)(4 bytes)
+	// 8-15 :* random data(8 bytes)
+	//16-31 :* md5sum of plain text(16 bytes)
+	//32-   :* data
+
+	// '*' is encrypted.
+	// 
+
+### Tombo Command Line CryptManager.cpp
+
+https://github.com/clach04/tombo/blob/8d0e95cd1cb51a2a6cbed1fa09fedac4c3c3f2c6/contrib/TomboCrypt/CryptManager.cpp#L9
+
+	// CryptManagerによる暗号化ファイルのフォーマット
+	// '*'は暗号化されたデータ
+	// 
+	// 0-3  : BF01(4 bytes)
+	// 4-7  : データ長(含む rand + md5sum)(4 bytes)
+	// 8-15 :* random data(8 bytes)
+	//16-31 :* 平文のmd5sum(16 bytes)
+	//32-   :* data
