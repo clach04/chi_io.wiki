@@ -17,7 +17,7 @@ https://github.com/clach04/tombo/blob/8d0e95cd1cb51a2a6cbed1fa09fedac4c3c3f2c6/S
 	//////////////////////////////////////////////////
 	// Encrypt data and add header
 	//////////////////////////////////////////////////
-	// CryptManagerによる暗号化ファイルのフォーマット
+	// CryptManagerによる暗号化ファイルのフォーマット - Formatting encrypted files with CryptManager
 	// The format of the container is:
 	// 0-3  : BF01(4 bytes)
 	// 4-7  : data length (include randum area + md5sum)(4 bytes)
