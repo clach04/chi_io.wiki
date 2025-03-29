@@ -1,3 +1,5 @@
+See https://github.com/clach04/chi_io/#file-format-specification
+
 Everything is little-endian.
 
     4-bytes (32-bit), fixed header text `BF01`
