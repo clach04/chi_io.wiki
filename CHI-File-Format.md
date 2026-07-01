@@ -11,7 +11,7 @@ Everything is little-endian.
 
 Also see
 
-  * #13
+  * https://github.com/clach04/chi_io/issues/13
 
 ## Extracts [sic] From Tombo original source code:
 
