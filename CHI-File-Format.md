@@ -9,6 +9,9 @@ Everything is little-endian.
     enc_len * bytes of unencrypted data
     Padding bytes (potentially none)
 
+Also see
+
+  * #13
 
 ## Extracts [sic] From Tombo original source code:
 
